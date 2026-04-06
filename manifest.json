@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT Chat Exporter",
+  "version": "2.0",
+  "description": "Full ChatGPT export — all messages, all code blocks, all versions. Auto-scrolls. Phase 1+2+3+4.",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "host_permissions": [
+    "https://chat.openai.com/*",
+    "https://chatgpt.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
